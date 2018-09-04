@@ -1,6 +1,6 @@
 ## Location
 
-There is an unindexed web page where you can run the votes for a particular meeting [here](http://mpi-forum.org/utils/voting.html).
+There is an unindexed web page where you can run the votes for a particular meeting [here](http://mpi-forum.org/utils/voting2.html).
 
 ## Prereqs
 
