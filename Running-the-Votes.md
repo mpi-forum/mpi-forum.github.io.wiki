@@ -18,19 +18,19 @@ Sometimes when you update the file, it takes a minute or two for GitHub to serve
 
 Assuming the prereqs have been followed, the upcoming ballots should be pre-populated with topics, types, and organizations. It should look like this:
 
-![](mpi-forum.org/images/new_vote.png)
+![](https://www.mpi-forum.org/images/new_vote.png)
 
 At the top of the page will be the number of votes needed to meet the individual ballot quorum for each ballot. If the meeting did not meet quorum, you will see this page:
 
-![](mpi-forum.org/images/no_quorum.png)
+![](https://www.mpi-forum.org/images/no_quorum.png)
 
 If you want to see the list of organizations that show up in any of the last three meetings and the status of their eligibility, scroll to the bottom of the page, where you can see this information:
 
-![](mpi-forum.org/images/orgs.png)
+![](https://www.mpi-forum.org/images/orgs.png)
 
 At this point, you can conduct the votes by dragging the organizations from the "Yes" column to the "Abstain" or "No" column if necessary. As the organizations are moved, the totals above each box will be updated and the current result will be highlighted. An example of a completed set of votes is here:
 
-![](mpi-forum.org/images/vote_results.png)
+![](https://www.mpi-forum.org/images/vote_results.png)
 
 In this example, the first ballot did not meet quorum (the ABSTAIN column is highlighted in yellow). The second ballot failed because it was a no-no vote that had a no vote (the NO column is highlighted in red). The third ballot passed (the YES column is highlighted in green).
 
@@ -38,7 +38,7 @@ In this example, the first ballot did not meet quorum (the ABSTAIN column is hig
 
 When the vote is over, scroll to the bottom of the page, where there will be some instructions on how to document the results of the ballot:
 
-![](mpi-forum.org/images/results.png)
+![](https://www.mpi-forum.org/images/results.png)
 
 Copy the appropriate text to the appropriate files in the Git repository and check them in. **DO NOT HIT REFRESH OR GO TO ANOTHER PAGE WITHOUT DOING THIS AS THE RESULTS MAY BE LOST!**
 
